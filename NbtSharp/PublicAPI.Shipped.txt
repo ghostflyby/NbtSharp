@@ -33,23 +33,23 @@ NbtSharp.NbtCompound.NbtCompound() -> void
 NbtSharp.NbtCompound.NbtCompound(int capacity) -> void
 NbtSharp.NbtCompound.NbtCompound(System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<string!, NbtSharp.NbtValue>>! collection) -> void
 NbtSharp.NbtCompoundElement
-NbtSharp.NbtCompoundElement.EnumerateMembers() -> NbtSharp.NbtCompoundElement.Enumerator
+NbtSharp.NbtCompoundElement.Count.get -> int
 NbtSharp.NbtCompoundElement.Enumerator
-NbtSharp.NbtCompoundElement.Enumerator.Current.get -> NbtSharp.NbtElement
+NbtSharp.NbtCompoundElement.Enumerator.Current.get -> System.Collections.Generic.KeyValuePair<string!, NbtSharp.NbtElement>
 NbtSharp.NbtCompoundElement.Enumerator.Dispose() -> void
 NbtSharp.NbtCompoundElement.Enumerator.Enumerator() -> void
 NbtSharp.NbtCompoundElement.Enumerator.GetEnumerator() -> NbtSharp.NbtCompoundElement.Enumerator
 NbtSharp.NbtCompoundElement.Enumerator.MoveNext() -> bool
-NbtSharp.NbtCompoundElement.Enumerator.Name.get -> string!
 NbtSharp.NbtCompoundElement.Enumerator.Reset() -> void
 NbtSharp.NbtCompoundElement.GetEnumerator() -> NbtSharp.NbtCompoundElement.Enumerator
-NbtSharp.NbtCompoundElement.GetMember(string! name) -> NbtSharp.NbtElement
-NbtSharp.NbtCompoundElement.MemberCount.get -> int
 NbtSharp.NbtCompoundElement.NbtCompoundElement() -> void
-NbtSharp.NbtCompoundElement.TryGetMember(string! name, out NbtSharp.NbtElement value) -> bool
+NbtSharp.NbtCompoundElement.this[string! key].get -> NbtSharp.NbtElement
+NbtSharp.NbtCompoundElement.TryGetValue(string! key, out NbtSharp.NbtElement value) -> bool
 NbtSharp.NbtContractInfo
-NbtSharp.NbtContractInfo.GetMember(string! clrName) -> NbtSharp.NbtMemberInfo?
+NbtSharp.NbtContractInfo.Count.get -> int
 NbtSharp.NbtContractInfo.Members.get -> System.Collections.Generic.IReadOnlyList<NbtSharp.NbtMemberInfo!>!
+NbtSharp.NbtContractInfo.this[string! key].get -> NbtSharp.NbtMemberInfo!
+NbtSharp.NbtContractInfo.TryGetValue(string! key, out NbtSharp.NbtMemberInfo! value) -> bool
 NbtSharp.NbtContractInfo.Type.get -> System.Type!
 NbtSharp.NbtConverter
 NbtSharp.NbtConverter.NbtConverter() -> void
@@ -139,7 +139,6 @@ NbtSharp.NbtList.Value.get -> object!
 NbtSharp.NbtListElement
 NbtSharp.NbtListElement.Count.get -> int
 NbtSharp.NbtListElement.ElementType.get -> NbtSharp.NbtTagType
-NbtSharp.NbtListElement.EnumerateElements() -> NbtSharp.NbtListElement.Enumerator
 NbtSharp.NbtListElement.Enumerator
 NbtSharp.NbtListElement.Enumerator.Current.get -> NbtSharp.NbtElement
 NbtSharp.NbtListElement.Enumerator.Dispose() -> void
@@ -147,7 +146,6 @@ NbtSharp.NbtListElement.Enumerator.Enumerator() -> void
 NbtSharp.NbtListElement.Enumerator.GetEnumerator() -> NbtSharp.NbtListElement.Enumerator
 NbtSharp.NbtListElement.Enumerator.MoveNext() -> bool
 NbtSharp.NbtListElement.Enumerator.Reset() -> void
-NbtSharp.NbtListElement.GetElementAt(int index) -> NbtSharp.NbtElement
 NbtSharp.NbtListElement.GetEnumerator() -> NbtSharp.NbtListElement.Enumerator
 NbtSharp.NbtListElement.NbtListElement() -> void
 NbtSharp.NbtListElement.this[int index].get -> NbtSharp.NbtElement
